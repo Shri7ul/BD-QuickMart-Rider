@@ -1,3 +1,5 @@
+> Mirror of `rider-app` in Shri7ul/BD-Quickmart-. Do not edit here; changes are synced from the main repo.
+
 # BD-QuickMart-Rider
 
 ## App README (from SWE-Lab-Project monorepo)
